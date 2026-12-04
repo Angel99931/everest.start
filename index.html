@@ -17,7 +17,10 @@
                 type="button"
                 class="project-qr-trigger"
                 id="projectQrTrigger"
-                title="Everest access symbol"
+                aria-haspopup="dialog"
+                aria-controls="projectQrModal"
+                aria-expanded="false"
+                title="Open Everest project QR"
             >
                 <span class="project-qr-trigger-icon" aria-hidden="true">
                     <span></span>
@@ -356,6 +359,43 @@
         </main>
     </div>
 
+    <div class="project-qr-modal" id="projectQrModal" hidden aria-hidden="true">
+        <div class="project-qr-backdrop" data-qr-close="backdrop"></div>
+        <div class="project-qr-dialog" role="dialog" aria-modal="true" aria-labelledby="projectQrTitle">
+            <button type="button" class="project-qr-close" id="projectQrClose" aria-label="Close QR panel">×</button>
+            <div class="project-qr-eyebrow">Everest access portal</div>
+            <h3 id="projectQrTitle">Bring <span class="project-qr-title-accent">Everest</span> to any device</h3>
+            <p>Scan the climb code or use the live link below to enter Everest quickly from wherever you are.</p>
+            <div class="project-qr-frame">
+                <div class="project-qr-glow"></div>
+                <div class="project-qr-code-shell">
+                    <div
+                        id="projectQrImage"
+                        class="project-qr-image"
+                        role="img"
+                        aria-label="QR code for Everest login page"
+                    ></div>
+                    <div class="project-qr-badge">
+                        <span class="project-qr-core" aria-hidden="true">
+                            <span class="project-qr-core-ring"></span>
+                            <span class="project-qr-core-peak"></span>
+                            <span class="project-qr-core-dot"></span>
+                        </span>
+                    </div>
+                </div>
+            </div>
+            <a
+                class="project-qr-link"
+                href="https://angel99931.github.io/everest.start/"
+                target="_blank"
+                rel="noreferrer noopener"
+            >
+                https://angel99931.github.io/everest.start/
+            </a>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/qr-code-styling@1.9.2/lib/qr-code-styling.js"></script>
     <script src="script.js"></script>
         <script>
         (function () {

@@ -23,6 +23,13 @@ const previewName = document.getElementById('profilePreviewName');
 const previewCourse = document.getElementById('profilePreviewCourse');
 const randomizeProfileBtn = document.getElementById('randomizeProfileBtn');
 const projectQrTrigger = document.getElementById('projectQrTrigger');
+const projectQrModal = document.getElementById('projectQrModal');
+const projectQrClose = document.getElementById('projectQrClose');
+const projectQrBackdrop = projectQrModal ? projectQrModal.querySelector('.project-qr-backdrop') : null;
+const projectQrImage = document.getElementById('projectQrImage');
+const EVEREST_START_URL = 'https://angel99931.github.io/everest.start/';
+let projectQrCloseTimer = null;
+let projectQrCodeInstance = null;
 
 let selectedColor = '#667eea';
 let selectedEmoji = '🧠';
@@ -327,10 +334,7 @@ function bindLiveInputs() {
         updatePreview();
     });
 
-    projectQrTrigger?.addEventListener('click', (event) => {
-        event.preventDefault();
-        event.stopPropagation();
-    });
+    setupProjectQrModal();
 }
 
 function randomizeProfile() {
@@ -361,5 +365,110 @@ function initRegisterPage() {
 
 initRegisterPage();
 
+// ===== Ventana del QR (restaurada) =====
+function renderProjectQrCode() {
+    if (!projectQrImage) return;
 
+    projectQrImage.classList.remove('is-fallback');
+    projectQrImage.replaceChildren();
 
+    if (typeof window.QRCodeStyling !== 'function') {
+        projectQrImage.classList.add('is-fallback');
+        return;
+    }
+
+    if (!projectQrCodeInstance) {
+        projectQrCodeInstance = new window.QRCodeStyling({
+            width: 256,
+            height: 256,
+            type: 'canvas',
+            data: EVEREST_START_URL,
+            margin: 12,
+            qrOptions: {
+                errorCorrectionLevel: 'Q'
+            },
+            dotsOptions: {
+                type: 'rounded',
+                color: '#4b74f0'
+            },
+            cornersSquareOptions: {
+                color: '#4b74f0',
+                type: 'extra-rounded'
+            },
+            cornersDotOptions: {
+                color: '#4b74f0',
+                type: 'dot'
+            },
+            backgroundOptions: {
+                color: '#ffffff'
+            }
+        });
+    } else {
+        projectQrCodeInstance.update({
+            data: EVEREST_START_URL
+        });
+    }
+
+    projectQrCodeInstance.append(projectQrImage);
+}
+
+function openProjectQrModal() {
+    if (!projectQrModal) return;
+
+    if (projectQrCloseTimer) {
+        window.clearTimeout(projectQrCloseTimer);
+        projectQrCloseTimer = null;
+    }
+
+    renderProjectQrCode();
+
+    projectQrModal.hidden = false;
+    projectQrModal.classList.remove('is-closing');
+    projectQrModal.setAttribute('aria-hidden', 'false');
+    projectQrTrigger?.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeProjectQrModal() {
+    if (!projectQrModal) return;
+
+    if (projectQrCloseTimer) {
+        window.clearTimeout(projectQrCloseTimer);
+        projectQrCloseTimer = null;
+    }
+
+    projectQrModal.classList.add('is-closing');
+    projectQrTrigger?.setAttribute('aria-expanded', 'false');
+
+    projectQrCloseTimer = window.setTimeout(() => {
+        projectQrModal.hidden = true;
+        projectQrModal.classList.remove('is-closing');
+        projectQrModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        projectQrCloseTimer = null;
+    }, 220);
+}
+
+function setupProjectQrModal() {
+    if (!projectQrTrigger || !projectQrModal) return;
+
+    projectQrTrigger.addEventListener('click', (event) => {
+        event.preventDefault();
+        openProjectQrModal();
+    });
+
+    projectQrClose?.addEventListener('click', (event) => {
+        event.preventDefault();
+        closeProjectQrModal();
+    });
+
+    projectQrBackdrop?.addEventListener('click', () => {
+        closeProjectQrModal();
+    });
+
+    document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && projectQrModal && !projectQrModal.hidden) {
+            closeProjectQrModal();
+        }
+    });
+}
