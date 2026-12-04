@@ -1538,3 +1538,166 @@ select:focus-visible,
     transform: translateY(0) scale(0.985);
     box-shadow: 0 8px 16px rgba(75, 116, 240, 0.08);
 }
+
+/* ===== Diseño para tablet y celular (restaurado) ===== */
+@media (max-width: 1100px) {
+    .left-panel,
+    .right-panel {
+        flex: none;
+    }
+
+    body {
+            flex-direction: column;
+        }
+
+    .left-panel,
+    .right-panel {
+            width: 100%;
+        }
+
+    .left-panel {
+            min-height: 320px;
+        }
+
+    .right-panel {
+            min-height: auto;
+        }
+}
+
+@media (max-width: 780px) {
+    .register-shell {
+            padding: 18px;
+        }
+
+    .register-card {
+            padding: 20px;
+        }
+
+    .customization-grid,
+    .register-summary {
+            grid-template-columns: 1fr;
+        }
+
+    .top-bar {
+            padding: 1.2rem 1.2rem 0;
+        }
+
+    .left-copy {
+            padding: 26px 22px;
+        }
+
+    .left-copy h1 {
+            font-size: 1.9rem;
+        }
+
+    .project-access-strip {
+            top: 18px;
+            left: 18px;
+            gap: 10px;
+        }
+
+    .project-affiliates {
+            min-height: 54px;
+            padding: 8px 10px 8px 12px;
+        }
+
+    .project-affiliates-copy strong {
+            font-size: 0.7rem;
+        }
+
+    .project-affiliates-copy span {
+            font-size: 0.66rem;
+        }
+
+    .project-affiliate-logo-shell {
+            width: 38px;
+            height: 38px;
+            border-radius: 12px;
+        }
+}
+
+@media (max-width: 560px) {
+    .left-panel {
+            display: none;
+        }
+
+    .right-panel {
+            width: 100%;
+        }
+
+    .register-shell {
+            padding: 14px;
+        }
+
+    .register-card {
+            padding: 16px;
+            border-radius: 20px;
+        }
+
+    .register-heading h2 {
+            font-size: 1.55rem;
+        }
+
+    .section-inline-note {
+            padding: 11px 12px;
+        }
+
+    #stepProfileSection .preview-card {
+            order: 3;
+            margin-top: 0;
+        }
+
+    #stepProfileSection .customization-grid {
+            order: 4;
+        }
+
+    .picker-block {
+            gap: 12px;
+        }
+
+    .picker-collapsible {
+            display: grid;
+            gap: 10px;
+            overflow: visible;
+            max-height: 1400px;
+            opacity: 1;
+            transition: max-height 0.28s ease, opacity 0.22s ease;
+        }
+
+    .color-options,
+    .emoji-options {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            max-height: 220px;
+        }
+
+    .preview-card {
+            align-items: flex-start;
+            position: sticky;
+            top: 10px;
+            z-index: 2;
+        }
+
+    .preview-avatar {
+            width: 68px;
+            height: 68px;
+        }
+
+    .randomize-btn {
+            min-width: 40px;
+            width: 40px;
+            padding: 0;
+            border-radius: 10px;
+        }
+
+    .randomize-text {
+            display: none;
+        }
+}
+
+/* Evita que los cuadros de color se monten unos sobre otros en pantallas estrechas:
+   las filas de la cuadrícula toman la altura real de cada cuadro (aspect-ratio 1/1). */
+.color-options,
+.emoji-options {
+    grid-auto-rows: max-content;
+    align-content: start;
+}
