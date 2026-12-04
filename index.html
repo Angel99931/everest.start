@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Everest ― Start Climbing</title>
+    <title>Everest &#8213; Start Climbing</title>
     <link rel="shortcut icon" type="x-icon" href="icons/Logo - Everest.png">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,10 +17,7 @@
                 type="button"
                 class="project-qr-trigger"
                 id="projectQrTrigger"
-                aria-haspopup="dialog"
-                aria-expanded="false"
-                aria-controls="projectQrModal"
-                title="Open Everest project QR"
+                title="Everest access symbol"
             >
                 <span class="project-qr-trigger-icon" aria-hidden="true">
                     <span></span>
@@ -119,13 +117,6 @@
                         <div class="customization-grid">
                             <div class="picker-block">
                                 <span class="field-label">Profile color</span>
-                                <button type="button" class="picker-toggle" id="colorPickerToggle" aria-expanded="false" aria-controls="colorPickerBody">
-                                    <span class="picker-toggle-copy">
-                                        <strong>Open color vault</strong>
-                                        <span>Reveal tones, palettes and your custom forge</span>
-                                    </span>
-                                    <span class="picker-toggle-icon" aria-hidden="true"></span>
-                                </button>
                                 <div class="picker-collapsible" id="colorPickerBody">
                                 <div class="color-options" id="colorOptions" role="radiogroup" aria-label="Profile color">
                                     <button type="button" class="color-swatch selected" data-color="#667eea" style="--swatch-color:#667eea" aria-label="Blue"></button>
@@ -152,317 +143,39 @@
                                     <button type="button" class="color-swatch" data-color="#42a5f5" style="--swatch-color:#42a5f5" aria-label="Ocean blue"></button>
                                     <button type="button" class="color-swatch" data-color="#26a69a" style="--swatch-color:#26a69a" aria-label="Mint"></button>
                                     <button type="button" class="color-swatch" data-color="#ff7043" style="--swatch-color:#ff7043" aria-label="Coral"></button>
-                                    <button type="button" class="color-swatch" data-color="#e53935" style="--swatch-color:#e53935" aria-label="Crimson"></button>
-                                    <button type="button" class="color-swatch" data-color="#d81b60" style="--swatch-color:#d81b60" aria-label="Magenta"></button>
-                                    <button type="button" class="color-swatch" data-color="#8e24aa" style="--swatch-color:#8e24aa" aria-label="Royal purple"></button>
-                                    <button type="button" class="color-swatch" data-color="#3949ab" style="--swatch-color:#3949ab" aria-label="Royal blue"></button>
-                                    <button type="button" class="color-swatch" data-color="#1e88e5" style="--swatch-color:#1e88e5" aria-label="Azure"></button>
-                                    <button type="button" class="color-swatch" data-color="#039be5" style="--swatch-color:#039be5" aria-label="Bright sky"></button>
-                                    <button type="button" class="color-swatch" data-color="#00acc1" style="--swatch-color:#00acc1" aria-label="Turquoise"></button>
-                                    <button type="button" class="color-swatch" data-color="#00897b" style="--swatch-color:#00897b" aria-label="Jade"></button>
-                                    <button type="button" class="color-swatch" data-color="#43a047" style="--swatch-color:#43a047" aria-label="Leaf green"></button>
-                                    <button type="button" class="color-swatch" data-color="#7cb342" style="--swatch-color:#7cb342" aria-label="Apple green"></button>
-                                    <button type="button" class="color-swatch" data-color="#c0ca33" style="--swatch-color:#c0ca33" aria-label="Olive yellow"></button>
-                                    <button type="button" class="color-swatch" data-color="#fdd835" style="--swatch-color:#fdd835" aria-label="Sun yellow"></button>
-                                    <button type="button" class="color-swatch" data-color="#ffb300" style="--swatch-color:#ffb300" aria-label="Golden amber"></button>
-                                    <button type="button" class="color-swatch" data-color="#fb8c00" style="--swatch-color:#fb8c00" aria-label="Pumpkin"></button>
-                                    <button type="button" class="color-swatch" data-color="#f4511e" style="--swatch-color:#f4511e" aria-label="Burnt orange"></button>
-                                    <button type="button" class="color-swatch" data-color="#6d4c41" style="--swatch-color:#6d4c41" aria-label="Coffee brown"></button>
-                                    <button type="button" class="color-swatch" data-color="#757575" style="--swatch-color:#757575" aria-label="Stone gray"></button>
-                                    <button type="button" class="color-swatch" data-color="#546e7a" style="--swatch-color:#546e7a" aria-label="Steel blue"></button>
-                                    <button type="button" class="color-swatch" data-color="#ad1457" style="--swatch-color:#ad1457" aria-label="Berry"></button>
-                                    <button type="button" class="color-swatch" data-color="#5e35b1" style="--swatch-color:#5e35b1" aria-label="Electric violet"></button>
-                                    <button type="button" class="color-swatch" data-color="#1565c0" style="--swatch-color:#1565c0" aria-label="Deep ocean"></button>
-                                    <button type="button" class="color-swatch" data-color="#2e7d32" style="--swatch-color:#2e7d32" aria-label="Forest green"></button>
-                                    <button type="button" class="color-swatch" data-color="#ef6c00" style="--swatch-color:#ef6c00" aria-label="Tangerine"></button>
-                                    <button type="button" class="color-swatch" data-color="#4e342e" style="--swatch-color:#4e342e" aria-label="Chocolate brown"></button>
-                                    <button type="button" class="color-swatch" data-color="#880e4f" style="--swatch-color:#880e4f" aria-label="Dark rose"></button>
-                                    <button type="button" class="color-swatch" data-color="#311b92" style="--swatch-color:#311b92" aria-label="Midnight purple"></button>
-                                    <button type="button" class="color-swatch" data-color="#0d47a1" style="--swatch-color:#0d47a1" aria-label="Navy blue"></button>
-                                    <button type="button" class="color-swatch" data-color="#004d40" style="--swatch-color:#004d40" aria-label="Deep teal"></button>
-                                    <button type="button" class="color-swatch" data-color="#1b5e20" style="--swatch-color:#1b5e20" aria-label="Deep green"></button>
-                                    <button type="button" class="color-swatch" data-color="#e65100" style="--swatch-color:#e65100" aria-label="Molten orange"></button>
-                                    <button type="button" class="color-swatch" data-color="#263238" style="--swatch-color:#263238" aria-label="Charcoal"></button>
-                                    <button type="button" class="color-swatch" data-color="#ff6f91" style="--swatch-color:#ff6f91" aria-label="Bubblegum"></button>
-                                    <button type="button" class="color-swatch" data-color="#6a4c93" style="--swatch-color:#6a4c93" aria-label="Plum"></button>
-                                    <button type="button" class="color-swatch" data-color="#1982c4" style="--swatch-color:#1982c4" aria-label="Cerulean"></button>
-                                    <button type="button" class="color-swatch" data-color="#00b4d8" style="--swatch-color:#00b4d8" aria-label="Aqua"></button>
-                                    <button type="button" class="color-swatch" data-color="#06d6a0" style="--swatch-color:#06d6a0" aria-label="Fresh mint"></button>
-                                    <button type="button" class="color-swatch" data-color="#8ac926" style="--swatch-color:#8ac926" aria-label="Spring green"></button>
-                                    <button type="button" class="color-swatch" data-color="#ffbe0b" style="--swatch-color:#ffbe0b" aria-label="Canary"></button>
-                                    <button type="button" class="color-swatch" data-color="#ff7f51" style="--swatch-color:#ff7f51" aria-label="Salmon"></button>
-                                    <button type="button" class="color-swatch" data-color="#a47148" style="--swatch-color:#a47148" aria-label="Wood brown"></button>
 
-                                    <button
-                                        type="button"
-                                        class="color-swatch custom-color-trigger"
-                                        id="customColorTrigger"
-                                        data-color=""
-                                        aria-expanded="false"
-                                        aria-label="Choose custom color"
-                                        title="Choose custom color"
-                                    >
-                                        <span class="custom-color-plus">+</span>
-                                    </button>
                                 </div>
-                                </div>
-
-                                <div class="custom-color-panel" id="customColorPanel" hidden>
-                                    <div class="custom-color-header">
-                                        <strong>Custom color</strong>
-                                        <span>Shape your Everest identity</span>
-                                        <div class="custom-color-drag-indicator" aria-hidden="true" title="Drag panel">
-                                            <span></span>
-                                            <span></span>
-                                            <span></span>
-                                            <span></span>
-                                        </div>
-                                    </div>
-
-                                    <div class="custom-color-preview-row">
-                                        <div class="custom-color-preview" id="customColorPreview"></div>
-                                        <div class="custom-color-values">
-                                            <span class="custom-color-label">Selected tone</span>
-                                            <strong id="customColorHex">#667eea</strong>
-                                        </div>
-                                    </div>
-
-                                    <div class="custom-color-bar-wrap">
-                                        <span class="custom-color-label">Preview bar</span>
-                                        <div class="custom-color-bar" id="customColorBar"></div>
-                                    </div>
-
-                                    <label class="custom-color-field">
-                                        <span>Hex color</span>
-                                        <input type="text" id="customColorText" value="#667eea" maxlength="7" placeholder="#667eea">
-                                    </label>
-
-                                    <button type="button" class="custom-studio-trigger" id="customStudioTrigger" aria-expanded="false">
-                                        <span class="custom-studio-trigger-copy">
-                                            <strong>Open Color Studio</strong>
-                                            <span>RGB, HSL and deeper color shaping</span>
-                                        </span>
-                                        <span class="custom-studio-trigger-icon" aria-hidden="true"></span>
-                                    </button>
-
-                                    <div class="custom-color-actions">
-                                        <button type="button" class="custom-color-btn secondary" id="customColorClose">Close</button>
-                                        <button type="button" class="custom-color-btn primary" id="customColorApply">Use this color</button>
-                                    </div>
-                                </div>
-
-                                <div class="custom-color-studio" id="customColorStudio" hidden>
-                                    <div class="custom-studio-heading">
-                                        <strong>Everest Color Studio</strong>
-                                        <span>Refine your identity with precision controls</span>
-                                        <div class="custom-color-drag-indicator custom-studio-drag-indicator" aria-hidden="true" title="Drag studio">
-                                            <span></span>
-                                            <span></span>
-                                            <span></span>
-                                            <span></span>
-                                        </div>
-                                    </div>
-
-                                    <div class="custom-picker-shell">
-                                        <div class="custom-picker-surface" id="customColorSurface" aria-label="Color surface">
-                                            <div class="custom-picker-surface-white"></div>
-                                            <div class="custom-picker-surface-black"></div>
-                                            <button type="button" class="custom-picker-handle" id="customColorSurfaceHandle" aria-label="Adjust saturation and lightness"></button>
-                                        </div>
-
-                                        <div class="custom-hue-wrap">
-                                            <span class="custom-color-label">Hue</span>
-                                            <div class="custom-hue-track" id="customHueTrack" aria-label="Hue">
-                                                <button type="button" class="custom-hue-handle" id="customHueHandle" aria-label="Adjust hue"></button>
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <div class="custom-studio-tabs" role="tablist" aria-label="Color method">
-                                        <button type="button" class="custom-studio-tab active" id="customTabRgb" data-mode="rgb" aria-selected="true">RGB</button>
-                                        <button type="button" class="custom-studio-tab" id="customTabHsl" data-mode="hsl" aria-selected="false">HSL</button>
-                                        <button type="button" class="custom-studio-tab custom-studio-tab-mobile" id="customTabHex" data-mode="hex" aria-selected="false">HEX</button>
-                                    </div>
-
-                                    <div class="custom-studio-panels">
-                                        <div class="custom-studio-mode active" id="customModeRgb" data-mode-panel="rgb">
-                                            <div class="custom-rgb-grid">
-                                                <label class="custom-color-field compact">
-                                                    <span>R</span>
-                                                    <input type="text" id="customColorR" value="102" maxlength="3" inputmode="numeric" placeholder="255">
-                                                </label>
-                                                <label class="custom-color-field compact">
-                                                    <span>G</span>
-                                                    <input type="text" id="customColorG" value="126" maxlength="3" inputmode="numeric" placeholder="255">
-                                                </label>
-                                                <label class="custom-color-field compact">
-                                                    <span>B</span>
-                                                    <input type="text" id="customColorB" value="234" maxlength="3" inputmode="numeric" placeholder="255">
-                                                </label>
-                                            </div>
-                                        </div>
-
-                                        <div class="custom-studio-mode" id="customModeHsl" data-mode-panel="hsl" hidden>
-                                            <div class="custom-rgb-grid">
-                                                <label class="custom-color-field compact">
-                                                    <span>H</span>
-                                                    <input type="text" id="customColorH" value="229" maxlength="3" inputmode="numeric" placeholder="360">
-                                                </label>
-                                                <label class="custom-color-field compact">
-                                                    <span>S</span>
-                                                    <input type="text" id="customColorS" value="75" maxlength="3" inputmode="numeric" placeholder="100">
-                                                </label>
-                                                <label class="custom-color-field compact">
-                                                    <span>L</span>
-                                                    <input type="text" id="customColorL" value="66" maxlength="3" inputmode="numeric" placeholder="100">
-                                                </label>
-                                            </div>
-                                        </div>
-
-                                        <div class="custom-studio-mode" id="customModeHex" data-mode-panel="hex" hidden>
-                                            <label class="custom-color-field">
-                                                <span>Hex precision</span>
-                                                <input type="text" id="customColorTextStudio" value="#667eea" maxlength="7" placeholder="#667eea">
-                                            </label>
-                                        </div>
-                                    </div>
-
-                                    <div class="custom-color-actions custom-studio-actions">
-                                        <button type="button" class="custom-color-btn secondary" id="customStudioClose">Close studio</button>
-                                    </div>
                                 </div>
                             </div>
 
                             <div class="picker-block">
                                 <span class="field-label">Profile emoji</span>
-                                <button type="button" class="picker-toggle" id="emojiPickerToggle" aria-expanded="false" aria-controls="emojiPickerBody">
-                                    <span class="picker-toggle-copy">
-                                        <strong>Open emoji kit</strong>
-                                        <span>Unfold faces, symbols and climbing energy</span>
-                                    </span>
-                                    <span class="picker-toggle-icon" aria-hidden="true"></span>
-                                </button>
                                 <div class="picker-collapsible" id="emojiPickerBody">
-                                <div class="emoji-options" id="emojiOptions" role="radiogroup" aria-label="Profile emoji">
-                                    <button type="button" class="emoji-choice selected" data-emoji="🧠">🧠</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🚀">🚀</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎯">🎯</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📚">📚</button>
-                                    <button type="button" class="emoji-choice" data-emoji="💡">💡</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎨">🎨</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧩">🧩</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌟">🌟</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🔥">🔥</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎓">🎓</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🛠️">🛠️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏆">🏆</button>
-                                    <button type="button" class="emoji-choice" data-emoji="😎">😎</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🤖">🤖</button>
-                                    <button type="button" class="emoji-choice" data-emoji="👑">👑</button>
-                                    <button type="button" class="emoji-choice" data-emoji="⚡">⚡</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌈">🌈</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦊">🦊</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐼">🐼</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐯">🐯</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦁">🦁</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐬">🐬</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦄">🦄</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐙">🐙</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🛡️">🛡️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎮">🎮</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎵">🎵</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📷">📷</button>
-                                    <button type="button" class="emoji-choice" data-emoji="✏️">✏️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📖">📖</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧪">🧪</button>
-                                    <button type="button" class="emoji-choice" data-emoji="💻">💻</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🛰️">🛰️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌍">🌍</button>
-                                    <button type="button" class="emoji-choice" data-emoji="☀️">☀️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌙">🌙</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍀">🍀</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌸">🌸</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍎">🍎</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍕">🍕</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏀">🏀</button>
-                                    <button type="button" class="emoji-choice" data-emoji="⚽">⚽</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏐">🏐</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🚲">🚲</button>
-                                    <button type="button" class="emoji-choice" data-emoji="😄">😄</button>
-                                    <button type="button" class="emoji-choice" data-emoji="😁">😁</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🥳">🥳</button>
-                                    <button type="button" class="emoji-choice" data-emoji="😇">😇</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🤩">🤩</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧐">🧐</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🤓">🤓</button>
-                                    <button type="button" class="emoji-choice" data-emoji="😺">😺</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐶">🐶</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐸">🐸</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐵">🐵</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦋">🦋</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐢">🐢</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦕">🦕</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🦖">🦖</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐧">🐧</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🐝">🐝</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌋">🌋</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌊">🌊</button>
-                                    <button type="button" class="emoji-choice" data-emoji="⛰️">⛰️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌴">🌴</button>
-                                    <button type="button" class="emoji-choice" data-emoji="❄️">❄️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="☁️">☁️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="⚙️">⚙️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🔧">🔧</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧰">🧰</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📌">📌</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📎">📎</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📍">📍</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🗂️">🗂️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📦">📦</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧭">🧭</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🔬">🔬</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧬">🧬</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🩺">🩺</button>
-                                    <button type="button" class="emoji-choice" data-emoji="📐">📐</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🖍️">🖍️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🖌️">🖌️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎬">🎬</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎧">🎧</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎹">🎹</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎸">🎸</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🥁">🥁</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏓">🏓</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏸">🏸</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🥇">🥇</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🚗">🚗</button>
-                                    <button type="button" class="emoji-choice" data-emoji="✈️">✈️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🚀">🚀</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🛸">🛸</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🏰">🏰</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🗼">🗼</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🎡">🎡</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍔">🍔</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍟">🍟</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍩">🍩</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🧁">🧁</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍉">🍉</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🍓">🍓</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌵">🌵</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌺">🌺</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌻">🌻</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🌼">🌼</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🪐">🪐</button>
-                                    <button type="button" class="emoji-choice" data-emoji="⭐">⭐</button>
-                                    <button type="button" class="emoji-choice" data-emoji="☄️">☄️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🫶">🫶</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🙌">🙌</button>
-                                    <button type="button" class="emoji-choice" data-emoji="👏">👏</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🤝">🤝</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🫡">🫡</button>
-                                    <button type="button" class="emoji-choice" data-emoji="💎">💎</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🔮">🔮</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🕹️">🕹️</button>
-                                    <button type="button" class="emoji-choice" data-emoji="🪄">🪄</button>
+                                                                                                <div class="emoji-options" id="emojiOptions" role="radiogroup" aria-label="Profile emoji">
+                                    <button type="button" class="emoji-choice selected" data-emoji="&#x1F9E0;">&#x1F9E0;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F680;">&#x1F680;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F3AF;">&#x1F3AF;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F4DA;">&#x1F4DA;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F4A1;">&#x1F4A1;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F3A8;">&#x1F3A8;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F9E9;">&#x1F9E9;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F31F;">&#x1F31F;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F525;">&#x1F525;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F393;">&#x1F393;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F6E0;&#xFE0F;">&#x1F6E0;&#xFE0F;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F3C6;">&#x1F3C6;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F60E;">&#x1F60E;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F916;">&#x1F916;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F451;">&#x1F451;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x26A1;">&#x26A1;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F308;">&#x1F308;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F98A;">&#x1F98A;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F43C;">&#x1F43C;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F42F;">&#x1F42F;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F981;">&#x1F981;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F42C;">&#x1F42C;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F984;">&#x1F984;</button>
+                                    <button type="button" class="emoji-choice" data-emoji="&#x1F419;">&#x1F419;</button>
                                 </div>
                                 </div>
                             </div>
@@ -470,7 +183,7 @@
 
                         <div class="preview-card">
                             <div class="preview-avatar" id="profilePreviewAvatar" aria-hidden="true">
-                                <span id="profilePreviewEmoji">🧠</span>
+                                <span id="profilePreviewEmoji">&#x1F9E0;</span>
                             </div>
                             <div class="preview-copy">
                                 <div class="preview-meta">
@@ -480,7 +193,7 @@
                                 <span id="profilePreviewCourse">Your course will appear here</span>
                             </div>
                             <button type="button" class="randomize-btn" id="randomizeProfileBtn" aria-label="Generate random profile">
-                                <span class="randomize-icon">🎲</span>
+                                <span class="randomize-icon">&#x1F3B2;</span>
                                 <span class="randomize-text">Shuffle identity</span>
                             </button>
                         </div>
@@ -543,15 +256,15 @@
                                         </button>
                                         <button type="button" class="course-option" data-value="4th Computer Science" data-search="4th Computer Science 4to Informatica">
                                             <span class="course-option-main">4th Computer Science</span>
-                                            <span class="course-option-alt">4to Informática</span>
+                                            <span class="course-option-alt">4to Inform&#225;tica</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="4th Nursing" data-search="4th Nursing 4to Enfermeria">
                                             <span class="course-option-main">4th Nursing</span>
-                                            <span class="course-option-alt">4to Enfermería</span>
+                                            <span class="course-option-alt">4to Enfermer&#237;a</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="4th Management" data-search="4th Management 4to Gestion">
                                             <span class="course-option-main">4th Management</span>
-                                            <span class="course-option-alt">4to Gestión</span>
+                                            <span class="course-option-alt">4to Gesti&#243;n</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="4th Marketing" data-search="4th Marketing 4to Mercadeo">
                                             <span class="course-option-main">4th Marketing</span>
@@ -563,19 +276,19 @@
                                         </button>
                                         <button type="button" class="course-option" data-value="4th Cabinetmaking" data-search="4th Cabinetmaking 4to Ebanisteria">
                                             <span class="course-option-main">4th Cabinetmaking</span>
-                                            <span class="course-option-alt">4to Ebanistería</span>
+                                            <span class="course-option-alt">4to Ebanister&#237;a</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="5th Computer Science" data-search="5th Computer Science 5to Informatica">
                                             <span class="course-option-main">5th Computer Science</span>
-                                            <span class="course-option-alt">5to Informática</span>
+                                            <span class="course-option-alt">5to Inform&#225;tica</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="5th Nursing" data-search="5th Nursing 5to Enfermeria">
                                             <span class="course-option-main">5th Nursing</span>
-                                            <span class="course-option-alt">5to Enfermería</span>
+                                            <span class="course-option-alt">5to Enfermer&#237;a</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="5th Management" data-search="5th Management 5to Gestion">
                                             <span class="course-option-main">5th Management</span>
-                                            <span class="course-option-alt">5to Gestión</span>
+                                            <span class="course-option-alt">5to Gesti&#243;n</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="5th Marketing" data-search="5th Marketing 5to Mercadeo">
                                             <span class="course-option-main">5th Marketing</span>
@@ -587,19 +300,19 @@
                                         </button>
                                         <button type="button" class="course-option" data-value="5th Cabinetmaking" data-search="5th Cabinetmaking 5to Ebanisteria">
                                             <span class="course-option-main">5th Cabinetmaking</span>
-                                            <span class="course-option-alt">5to Ebanistería</span>
+                                            <span class="course-option-alt">5to Ebanister&#237;a</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="6th Computer Science" data-search="6th Computer Science 6to Informatica">
                                             <span class="course-option-main">6th Computer Science</span>
-                                            <span class="course-option-alt">6to Informática</span>
+                                            <span class="course-option-alt">6to Inform&#225;tica</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="6th Nursing" data-search="6th Nursing 6to Enfermeria">
                                             <span class="course-option-main">6th Nursing</span>
-                                            <span class="course-option-alt">6to Enfermería</span>
+                                            <span class="course-option-alt">6to Enfermer&#237;a</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="6th Management" data-search="6th Management 6to Gestion">
                                             <span class="course-option-main">6th Management</span>
-                                            <span class="course-option-alt">6to Gestión</span>
+                                            <span class="course-option-alt">6to Gesti&#243;n</span>
                                         </button>
                                         <button type="button" class="course-option" data-value="6th Marketing" data-search="6th Marketing 6to Mercadeo">
                                             <span class="course-option-main">6th Marketing</span>
@@ -611,7 +324,7 @@
                                         </button>
                                         <button type="button" class="course-option" data-value="6th Cabinetmaking" data-search="6th Cabinetmaking 6to Ebanisteria">
                                             <span class="course-option-main">6th Cabinetmaking</span>
-                                            <span class="course-option-alt">6to Ebanistería</span>
+                                            <span class="course-option-alt">6to Ebanister&#237;a</span>
                                         </button>
                                     </div>
                                 </div>
@@ -639,48 +352,89 @@
                     </div>
                 </form>
 
-                <div class="feedback-message" id="feedbackMessage" aria-live="polite"></div>
             </section>
         </main>
     </div>
 
-    <div class="project-qr-modal" id="projectQrModal" hidden aria-hidden="true">
-        <div class="project-qr-backdrop" data-qr-close="backdrop"></div>
-        <div class="project-qr-dialog" role="dialog" aria-modal="true" aria-labelledby="projectQrTitle">
-            <button type="button" class="project-qr-close" id="projectQrClose" aria-label="Close QR panel">×</button>
-            <div class="project-qr-eyebrow">Everest access portal</div>
-            <h3 id="projectQrTitle">Bring <span class="project-qr-title-accent">Everest</span> to any device</h3>
-            <p>Scan the climb code or use the live link below to enter Everest quickly from wherever you are.</p>
-            <div class="project-qr-frame">
-                <div class="project-qr-glow"></div>
-                <div class="project-qr-code-shell">
-                    <div
-                        id="projectQrImage"
-                        class="project-qr-image"
-                        role="img"
-                        aria-label="QR code for Everest login page"
-                    ></div>
-                    <div class="project-qr-badge">
-                        <span class="project-qr-core" aria-hidden="true">
-                            <span class="project-qr-core-ring"></span>
-                            <span class="project-qr-core-peak"></span>
-                            <span class="project-qr-core-dot"></span>
-                        </span>
-                    </div>
-                </div>
-            </div>
-            <a
-                class="project-qr-link"
-                href="https://astroversed.github.io/everest.start/"
-                target="_blank"
-                rel="noreferrer noopener"
-            >
-                https://astroversed.github.io/everest.start/
-            </a>
-        </div>
-    </div>
-
-    <script src="https://unpkg.com/qr-code-styling@1.9.2/lib/qr-code-styling.js"></script>
     <script src="script.js"></script>
+        <script>
+        (function () {
+            const emojiMap = new Map([
+                ['🧠', '\u{1F9E0}'], ['&#x1F9E0;', '\u{1F9E0}'],
+                ['🚀', '\u{1F680}'], ['&#x1F680;', '\u{1F680}'],
+                ['🎯', '\u{1F3AF}'], ['&#x1F3AF;', '\u{1F3AF}'],
+                ['📚', '\u{1F4DA}'], ['&#x1F4DA;', '\u{1F4DA}'],
+                ['💡', '\u{1F4A1}'], ['&#x1F4A1;', '\u{1F4A1}'],
+                ['🎨', '\u{1F3A8}'], ['&#x1F3A8;', '\u{1F3A8}'],
+                ['🧩', '\u{1F9E9}'], ['&#x1F9E9;', '\u{1F9E9}'],
+                ['🌟', '\u{1F31F}'], ['&#x1F31F;', '\u{1F31F}'],
+                ['🔥', '\u{1F525}'], ['&#x1F525;', '\u{1F525}'],
+                ['🎓', '\u{1F393}'], ['&#x1F393;', '\u{1F393}'],
+                ['🛠️', '\u{1F6E0}\uFE0F'], ['&#x1F6E0;&#xFE0F;', '\u{1F6E0}\uFE0F'],
+                ['🏆', '\u{1F3C6}'], ['&#x1F3C6;', '\u{1F3C6}'],
+                ['😎', '\u{1F60E}'], ['&#x1F60E;', '\u{1F60E}'],
+                ['🤖', '\u{1F916}'], ['&#x1F916;', '\u{1F916}'],
+                ['👑', '\u{1F451}'], ['&#x1F451;', '\u{1F451}'],
+                ['⚡', '\u26A1'], ['&#x26A1;', '\u26A1'],
+                ['🌈', '\u{1F308}'], ['&#x1F308;', '\u{1F308}'],
+                ['🦊', '\u{1F98A}'], ['&#x1F98A;', '\u{1F98A}'],
+                ['🐼', '\u{1F43C}'], ['&#x1F43C;', '\u{1F43C}'],
+                ['🐯', '\u{1F42F}'], ['&#x1F42F;', '\u{1F42F}'],
+                ['🦁', '\u{1F981}'], ['&#x1F981;', '\u{1F981}'],
+                ['🐬', '\u{1F42C}'], ['&#x1F42C;', '\u{1F42C}'],
+                ['🦄', '\u{1F984}'], ['&#x1F984;', '\u{1F984}'],
+                ['🐙', '\u{1F419}'], ['&#x1F419;', '\u{1F419}'],
+                ['🎲', '\u{1F3B2}'], ['&#x1F3B2;', '\u{1F3B2}']
+            ]);
+
+            function normalizeEmoji(value) {
+                if (!value) return value;
+                return emojiMap.get(value) || value;
+            }
+
+            function repairNode(root) {
+                root.querySelectorAll?.('[data-emoji]').forEach((button) => {
+                    const next = normalizeEmoji(button.getAttribute('data-emoji'));
+                    if (next && next !== button.getAttribute('data-emoji')) button.setAttribute('data-emoji', next);
+                    if (button.textContent) button.textContent = normalizeEmoji(button.textContent.trim());
+                });
+                const preview = root.querySelector?.('#profilePreviewEmoji');
+                if (preview) preview.textContent = normalizeEmoji((preview.textContent || '').trim()) || '\u{1F9E0}';
+                const random = root.querySelector?.('.randomize-icon');
+                if (random) random.textContent = normalizeEmoji((random.textContent || '').trim()) || '\u{1F3B2}';
+            }
+
+            function startEmojiCollision() {
+                if (!window.__EVEREST_EMOJI_COLLISION_ENABLED__ || window.__EVEREST_EMOJI_COLLISION_STARTED__) return;
+                window.__EVEREST_EMOJI_COLLISION_STARTED__ = true;
+                repairNode(document);
+                const observer = new MutationObserver(function () { repairNode(document); });
+                observer.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['data-emoji'] });
+            }
+
+            function scheduleEmojiCollisionWakeup() {
+                const wakeAt = window.__EVEREST_EMOJI_COLLISION_AT__;
+                if (!Number.isFinite(wakeAt)) return;
+
+                const wakeTimer = window.setInterval(() => {
+                    if (Date.now() < wakeAt) return;
+                    window.clearInterval(wakeTimer);
+                    window.__EVEREST_EMOJI_COLLISION_ENABLED__ = true;
+                    startEmojiCollision();
+                }, 60000);
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                if (window.__EVEREST_EMOJI_COLLISION_ENABLED__) {
+                    startEmojiCollision();
+                    return;
+                }
+
+                scheduleEmojiCollisionWakeup();
+            });
+        }());
+    </script>
 </body>
 </html>
+
+
